@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>📚 StudyMate AI</h2>
+        <span>Your Personal Study Assistant</span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <p>WELCOME TO STUDYMATE</p>
+            <h1>Plan smarter. Study better! ✨</h1>
+            <p>Let AI organize your study schedule and help you
+            prepare for examinations.</p>
+
+            <button onclick="startPlanning()">
+                Create My Study Plan →
+            </button>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>📖 Total Subjects</h3>
+                <h2 id="subjects">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>📝 Pending Topics</h3>
+                <h2 id="pending">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>⏰ Study Hours</h3>
+                <h2 id="hours">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>🎯 Completed Topics</h3>
+                <h2 id="completed">0</h2>
+            </div>
+
+        </section>
+        <section class="input-section" id="inputSection">
+
+    <h2>📝 Create Your Study Plan</h2>
+    <p>Enter your academic details below.</p>
+
+    <form id="studyForm">
+
+        <label>Subject Name</label>
+        <input
+            type="text"
+            id="subjectName"
+            placeholder="Example: Mathematics"
+            required
+        >
+
+        <label>Topics (separate with commas)</label>
+        <textarea
+            id="topics"
+            placeholder="Algebra, Calculus, Trigonometry"
+            required
+        ></textarea>
+
+        <label>Examination Date</label>
+        <input
+            type="date"
+            id="examDate"
+            required
+        >
+
+        <label>Daily Available Study Hours</label>
+        <input
+            type="number"
+            id="studyHours"
+            min="1"
+            max="16"
+            placeholder="Example: 4"
+            required
+        >
+
+        <button type="submit">
+            + Add Subject
+        </button>
+
+    </form>
+
+    <div id="subjectList">ss
+        <h3>📚 Added Subjects</h3>
+        <p>No subjects added yet.</p>
+    </div>
+
+</section>
+
+            <section class="planner" id="planner">
+
+    <h2>📅 My Study Timetable</h2>
+
+    <p>Your personalized study schedule will appear here.</p>
+
+    <button onclick="generateTimetable()">
+        ✨ Generate My Timetable
+    </button>
+
+    <div id="timetableOutput">
+
+        <div class="empty-state">
+            <h1>📚</h1>
+            <h3>No study plan yet!</h3>
+            <p>Add your subjects and generate your timetable.</p>
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
